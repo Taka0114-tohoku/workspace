@@ -5,6 +5,7 @@
         <title></title>
     </head>
     <body>
-        時間 :
-        <%=new Date() %>
-</body>
+        時間:    
+        <%=new Date() %> 
+    </body>
+</html>
